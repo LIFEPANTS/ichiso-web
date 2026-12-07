@@ -6,6 +6,9 @@
   <title>Ichiso AB — Software Ventures &amp; Technical Consultancy</title>
   <meta name="description" content="Ichiso AB is a Swedish technology company incubating, developing, and distributing proprietary cloud platforms, SaaS, apps, and games, while offering senior consultancy in software architecture, AI, and technical leadership.">
   <link rel="canonical" href="https://ichiso.se/">
+  <link rel="alternate" hreflang="en" href="https://ichiso.se/">
+  <link rel="alternate" hreflang="sv" href="https://ichiso.se/?lang=sv">
+  <link rel="alternate" hreflang="x-default" href="https://ichiso.se/">
   <meta name="theme-color" content="#132b27">
 
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -30,20 +33,44 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Ichiso",
-    "legalName": "Ichiso AB",
-    "url": "https://ichiso.se",
-    "logo": "https://ichiso.se/assets/icon-180.png",
-    "identifier": {
-      "@type": "PropertyValue",
-      "name": "Organisationsnummer",
-      "value": "559612-2845"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "addressCountry": "SE"
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://ichiso.se/#organization",
+        "name": "Ichiso",
+        "legalName": "Ichiso AB",
+        "url": "https://ichiso.se",
+        "logo": "https://ichiso.se/assets/icon-180.png",
+        "description": "Swedish technology company incubating, developing, and distributing proprietary cloud platforms, SaaS, apps, and games, while offering senior consultancy in software architecture, AI, product engineering, and technical leadership.",
+        "identifier": {
+          "@type": "PropertyValue",
+          "name": "Organisationsnummer",
+          "value": "559612-2845"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "SE"
+        },
+        "knowsAbout": [
+          "Cloud Computing",
+          "Software as a Service (SaaS)",
+          "Software Architecture",
+          "Artificial Intelligence",
+          "Product Development",
+          "Technical Consultancy"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://ichiso.se/#website",
+        "url": "https://ichiso.se",
+        "name": "Ichiso AB",
+        "inLanguage": ["en", "sv"],
+        "publisher": {
+          "@id": "https://ichiso.se/#organization"
+        }
+      }
+    ]
   }
   </script>
 </head>
