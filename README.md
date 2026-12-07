@@ -7,7 +7,7 @@ Minimal corporate website for **Ichiso AB** (`Org.nr 559612-2845`), configured f
 1. Create a public GitHub repository (for example, `ichiso-web`) under your GitHub account.
 2. Push this local repository:
    ```powershell
-   git remote add origin https://github.com/<your-username>/ichiso-web.git
+   git remote add origin https://github.com/LIFEPANTS/ichiso-web.git
    git push -u origin main
    ```
 3. In GitHub, open **Settings → Pages**:
@@ -30,7 +30,7 @@ In your domain registrar / DNS provider for `ichiso.se`, configure the GitHub Pa
 | `AAAA` | `@` | `2606:50c0:8001::153` |
 | `AAAA` | `@` | `2606:50c0:8002::153` |
 | `AAAA` | `@` | `2606:50c0:8003::153` |
-| `CNAME` | `www` | `<your-username>.github.io` |
+| `CNAME` | `www` | `lifepants.github.io` |
 
 ## 3. Adding `ichiso.com` Later
 
